@@ -1,0 +1,16 @@
+{
+  "repo": "sveltejs/svelte",
+  "path": "pnpm-lock.yaml",
+  "since": "2026-03-01T00:00:00Z",
+  "until": "2026-07-23T23:59:59Z",
+  "commits": 14,
+  "adoptions": 140,
+  "reappearedSkipped": 0,
+  "unparsedInLastSnapshot": 0,
+  "unparsedMaxInASnapshot": 0,
+  "lookup": {
+    "ok": 140,
+    "no-publish-time": 0,
+    "registry-unreadable": 0
+  }
+}

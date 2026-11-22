@@ -1,0 +1,16 @@
+{
+  "repo": "vuejs/core",
+  "path": "pnpm-lock.yaml",
+  "since": "2026-02-01T00:00:00Z",
+  "until": "2026-05-13T23:59:59Z",
+  "commits": 44,
+  "adoptions": 646,
+  "reappearedSkipped": 0,
+  "unparsedInLastSnapshot": 0,
+  "unparsedMaxInASnapshot": 0,
+  "lookup": {
+    "ok": 646,
+    "no-publish-time": 0,
+    "registry-unreadable": 0
+  }
+}

@@ -640,6 +640,146 @@
       "negativeAge": 0
     },
     {
+      "dataset": "svelte-before",
+      "cooldownDays": 1,
+      "adoptions": 140,
+      "delayed": 6,
+      "delayedShare": 0.04285714285714286,
+      "medianDelayHours": 14.076743611111112,
+      "maxDelayHours": 23.75647777777778,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "svelte-before",
+      "cooldownDays": 2,
+      "adoptions": 140,
+      "delayed": 8,
+      "delayedShare": 0.05714285714285714,
+      "medianDelayHours": 28.646799305555554,
+      "maxDelayHours": 47.756477777777775,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "svelte-before",
+      "cooldownDays": 3,
+      "adoptions": 140,
+      "delayed": 8,
+      "delayedShare": 0.05714285714285714,
+      "medianDelayHours": 52.64679930555556,
+      "maxDelayHours": 71.75647777777777,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "svelte-before",
+      "cooldownDays": 5,
+      "adoptions": 140,
+      "delayed": 38,
+      "delayedShare": 0.2714285714285714,
+      "medianDelayHours": 31.891285833333335,
+      "maxDelayHours": 119.75647777777777,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "svelte-before",
+      "cooldownDays": 7,
+      "adoptions": 140,
+      "delayed": 68,
+      "delayedShare": 0.4857142857142857,
+      "medianDelayHours": 79.86659888888889,
+      "maxDelayHours": 167.75647777777777,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "svelte-before",
+      "cooldownDays": 14,
+      "adoptions": 140,
+      "delayed": 105,
+      "delayedShare": 0.75,
+      "medianDelayHours": 211.06445944444442,
+      "maxDelayHours": 335.7564777777778,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "svelte-before",
+      "cooldownDays": 30,
+      "adoptions": 140,
+      "delayed": 116,
+      "delayedShare": 0.8285714285714286,
+      "medianDelayHours": 595.0561209722223,
+      "maxDelayHours": 719.7564777777778,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "trpc-before",
+      "cooldownDays": 1,
+      "adoptions": 303,
+      "delayed": 35,
+      "delayedShare": 0.11551155115511551,
+      "medianDelayHours": 22.046178333333334,
+      "maxDelayHours": 23.528738055555557,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "trpc-before",
+      "cooldownDays": 2,
+      "adoptions": 303,
+      "delayed": 45,
+      "delayedShare": 0.1485148514851485,
+      "medianDelayHours": 45.486533055555554,
+      "maxDelayHours": 47.52873805555556,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "trpc-before",
+      "cooldownDays": 3,
+      "adoptions": 303,
+      "delayed": 53,
+      "delayedShare": 0.17491749174917492,
+      "medianDelayHours": 68.55086,
+      "maxDelayHours": 71.52873805555555,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "trpc-before",
+      "cooldownDays": 5,
+      "adoptions": 303,
+      "delayed": 61,
+      "delayedShare": 0.20132013201320131,
+      "medianDelayHours": 114.11842555555556,
+      "maxDelayHours": 119.52873805555555,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "trpc-before",
+      "cooldownDays": 7,
+      "adoptions": 303,
+      "delayed": 64,
+      "delayedShare": 0.21122112211221122,
+      "medianDelayHours": 157.30503499999998,
+      "maxDelayHours": 167.52873805555555,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "trpc-before",
+      "cooldownDays": 14,
+      "adoptions": 303,
+      "delayed": 92,
+      "delayedShare": 0.30363036303630364,
+      "medianDelayHours": 283.7390940277778,
+      "maxDelayHours": 335.52873805555555,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "trpc-before",
+      "cooldownDays": 30,
+      "adoptions": 303,
+      "delayed": 181,
+      "delayedShare": 0.5973597359735974,
+      "medianDelayHours": 422.813865,
+      "maxDelayHours": 719.5287380555556,
+      "negativeAge": 0
+    },
+    {
       "dataset": "vite-after",
       "cooldownDays": 1,
       "adoptions": 2916,
@@ -777,6 +917,146 @@
       "delayedShare": 0.9750542299349241,
       "medianDelayHours": 628.7239168055555,
       "maxDelayHours": 719.8766777777778,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-after",
+      "cooldownDays": 1,
+      "adoptions": 835,
+      "delayed": 0,
+      "delayedShare": 0,
+      "medianDelayHours": null,
+      "maxDelayHours": null,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-after",
+      "cooldownDays": 2,
+      "adoptions": 835,
+      "delayed": 28,
+      "delayedShare": 0.033532934131736525,
+      "medianDelayHours": 13.655124305555557,
+      "maxDelayHours": 23.316961666666668,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-after",
+      "cooldownDays": 3,
+      "adoptions": 835,
+      "delayed": 143,
+      "delayedShare": 0.17125748502994012,
+      "medianDelayHours": 11.659464444444446,
+      "maxDelayHours": 47.31696166666667,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-after",
+      "cooldownDays": 5,
+      "adoptions": 835,
+      "delayed": 212,
+      "delayedShare": 0.25389221556886227,
+      "medianDelayHours": 55.86225736111111,
+      "maxDelayHours": 95.31696166666667,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-after",
+      "cooldownDays": 7,
+      "adoptions": 835,
+      "delayed": 386,
+      "delayedShare": 0.4622754491017964,
+      "medianDelayHours": 71.29032875,
+      "maxDelayHours": 143.31696166666666,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-after",
+      "cooldownDays": 14,
+      "adoptions": 835,
+      "delayed": 613,
+      "delayedShare": 0.7341317365269461,
+      "medianDelayHours": 190.13025305555556,
+      "maxDelayHours": 311.31696166666666,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-after",
+      "cooldownDays": 30,
+      "adoptions": 835,
+      "delayed": 728,
+      "delayedShare": 0.8718562874251496,
+      "medianDelayHours": 554.9586302777777,
+      "maxDelayHours": 695.3169616666667,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-before",
+      "cooldownDays": 1,
+      "adoptions": 646,
+      "delayed": 41,
+      "delayedShare": 0.06346749226006192,
+      "medianDelayHours": 6.80369111111111,
+      "maxDelayHours": 19.87139777777778,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-before",
+      "cooldownDays": 2,
+      "adoptions": 646,
+      "delayed": 156,
+      "delayedShare": 0.24148606811145512,
+      "medianDelayHours": 8.923893611111112,
+      "maxDelayHours": 43.87139777777778,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-before",
+      "cooldownDays": 3,
+      "adoptions": 646,
+      "delayed": 201,
+      "delayedShare": 0.3111455108359133,
+      "medianDelayHours": 32.801723333333335,
+      "maxDelayHours": 67.87139777777777,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-before",
+      "cooldownDays": 5,
+      "adoptions": 646,
+      "delayed": 329,
+      "delayedShare": 0.5092879256965944,
+      "medianDelayHours": 62.54850583333333,
+      "maxDelayHours": 115.87139777777777,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-before",
+      "cooldownDays": 7,
+      "adoptions": 646,
+      "delayed": 397,
+      "delayedShare": 0.6145510835913313,
+      "medianDelayHours": 99.83072305555555,
+      "maxDelayHours": 163.8713977777778,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-before",
+      "cooldownDays": 14,
+      "adoptions": 646,
+      "delayed": 560,
+      "delayedShare": 0.8668730650154799,
+      "medianDelayHours": 248.22195,
+      "maxDelayHours": 331.87139777777776,
+      "negativeAge": 0
+    },
+    {
+      "dataset": "vue-core-before",
+      "cooldownDays": 30,
+      "adoptions": 646,
+      "delayed": 603,
+      "delayedShare": 0.93343653250774,
+      "medianDelayHours": 632.2004319444444,
+      "maxDelayHours": 715.8713977777778,
       "negativeAge": 0
     },
     {

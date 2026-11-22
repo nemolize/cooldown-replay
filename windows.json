@@ -8,6 +8,10 @@
   { "name": "react-hook-form-zod-demo-before", "repo": "nemolize/react-hook-form-zod-demo", "path": "pnpm-lock.yaml", "until": "2026-06-04T23:59:59Z" },
   { "name": "puppeteer-before", "repo": "puppeteer/puppeteer", "path": "package-lock.json", "since": "2026-05-01T00:00:00Z", "until": "2026-08-04T23:59:59Z" },
   { "name": "puppeteer-after", "repo": "puppeteer/puppeteer", "path": "package-lock.json", "since": "2026-08-05T00:00:00Z" },
+  { "name": "vue-core-before", "repo": "vuejs/core", "path": "pnpm-lock.yaml", "since": "2026-02-01T00:00:00Z", "until": "2026-05-13T23:59:59Z" },
+  { "name": "vue-core-after", "repo": "vuejs/core", "path": "pnpm-lock.yaml", "since": "2026-05-15T00:00:00Z" },
+  { "name": "svelte-before", "repo": "sveltejs/svelte", "path": "pnpm-lock.yaml", "since": "2026-03-01T00:00:00Z", "until": "2026-07-23T23:59:59Z" },
+  { "name": "trpc-before", "repo": "trpc/trpc", "path": "pnpm-lock.yaml", "since": "2026-02-01T00:00:00Z", "until": "2026-09-11T23:59:59Z" },
   { "name": "vite-before", "repo": "vitejs/vite", "path": "pnpm-lock.yaml", "since": "2026-03-01T00:00:00Z", "until": "2026-06-13T23:59:59Z" },
   { "name": "vite-after", "repo": "vitejs/vite", "path": "pnpm-lock.yaml", "since": "2026-06-25T00:00:00Z" }
 ]
